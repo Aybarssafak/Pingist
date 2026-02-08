@@ -1,0 +1,7 @@
+customtkinter
+ping3
+psutil
+pystray
+Pillow
+wmi
+pywin32
